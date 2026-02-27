@@ -1,0 +1,279 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.container {
+  width: 1210px;
+  margin: 0 auto;
+}
+.img-nav {
+  background-image: url("./images/Content.png");
+  background-size: 100%;
+  height: 1150px;
+}
+.div-nav {
+  color: #fff;
+}
+.link {
+  list-style-type: none;
+  color: #fff;
+  position: relative;
+  top: 22px;
+  left: 100px;
+  font-family: sans-serif;
+}
+.links {
+  display: flex;
+  gap: 32px;
+}
+.yozuv {
+  position: relative;
+  left: 220px;
+}
+.font-bmw {
+  color: #fff;
+  font-family: sans-serif;
+  margin-top: 248px;
+}
+.div-span {
+  color: rgba(147, 197, 253, 1);
+}
+.div-p {
+  color: #fff;
+  font-family: sans-serif;
+}
+.btn {
+  margin-top: 10px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  border-radius: 8px;
+  color: #fff;
+  background-color: black;
+  border: 1px solid #fff;
+}
+.btn:hover {
+  color: #000000;
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  transition: all 0.3s linear;
+}
+.span-h1 {
+  color: #fff;
+  font-family: sans-serif;
+  padding-top: 400px;
+}
+.btn-span {
+  background-color: #000000;
+  color: #fff;
+  border: 1px solid #fff;
+  padding-left: 100.9px;
+  padding-right: 100.9px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-radius: 8px;
+  margin-left: 15px;
+}
+.ter {
+  background-color: #000000;
+  color: #ffffff;
+}
+.ter:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transition: all 0.3s linear;
+}
+
+/* search */
+
+.yangi-div {
+  background-color: #000000;
+  background-size: 100%;
+  border-radius: 10px;
+  height: 1000px;
+}
+.h1-span {
+  color: rgba(147, 197, 253, 1);
+}
+.h1 {
+  color: #fff;
+}
+.div-img{
+  background-color: #ffffff;
+  width: 680px;
+  height: 400px;
+  margin-left: 32px;
+  border-radius: 24px;
+  margin-top: 48px;
+}
+.img-h2 {
+  font-family: sans-serif;
+  position: relative;
+  top: 32px;
+  left: 28px;
+}
+.port {
+  width: 500px;
+  transition: all 0.3s linear;
+}
+.port1 {
+  width: 470px;
+  margin-left: 15px;
+  margin-top: 30px;
+}
+.port1:hover {
+  transform: scale(1.2);
+  transition: all 0.3s linear;
+}
+.img-con {
+  display: flex;
+}
+.comon {
+  margin-right: 30px;
+  width: 650px;
+}
+.con {
+  margin-left: 40px;
+  width: 380px;
+  padding-top: 50px;
+  transform: scale(1.2);
+  transition: all 0.3s linear;
+}
+.con:hover {
+  width: 440px;
+  padding-top: 50px;
+  transform: scale(1.2);
+  transition: all 0.3s linear;
+}
+.conta {
+  display: flex;
+  background-color: #ffffff;
+  width: 530px;
+  height: 400px;
+  margin-left: 32px;
+  border-radius: 24px;
+  margin-top: 48px;
+}
+.org {
+  width: 400px;
+  margin-left: 25px;
+  margin-top: 50px;
+}
+.org:hover {
+  transform: scale(1.2);
+  transition: all 0.3s linear;
+}
+.comont {
+  width: 600px;
+  background-color: #ffffff;
+  margin-left: 145px;
+  border-radius: 24px;
+}
+.dev {
+  background-color: #ffffff;
+  width: 690px;
+  height: 400px;
+  margin-left: 32px;
+  border-radius: 24px;
+  margin-top: 50px;
+}
+.conmonter {
+  width: 450px;
+}
+.conmonter:hover {
+  transform: scale(1.2);
+}
+.cars {
+  background-color: #000000;
+}
+/* search */
+.popular {
+  color: #93c5fd;
+}
+.cars-h1 {
+  color: #ffffff;
+}
+
+.popular-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.popular-card {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  gap: 20px;
+}
+
+.popular-type {
+  color: #fb923c;
+  width: 100%;
+}
+.popular-card-img {
+  width: 100%;
+  height: 205px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 8px;
+}
+.popular-card-img:hover{
+  transform: translate(-30px);
+  transition: all 0.3s linear;
+}
+.popular-card-img img {
+  width: 100%;
+}
+
+.popular-name-wrapper {
+  padding: 20px 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.like-btn {
+  width: 24px;
+  height: 24px;
+}
+
+.popular-card-buy-sec {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+.popular-h1{
+    margin-top: 200px;
+    color: #ffffff;
+}
+.clas{
+  margin-top: 100px;
+  background-color: #ffffff;
+  color: #000000;
+  transform: scale(1.2);
+  transition: all 0.3s linear;
+  border: 1px;
+}
+.clas:hover{
+  background-color: #000000;
+  color: #ffffff;
+  transform: scale(1.2);
+  transition: all 0.3s linear;
+  border: 1px;
+}
+.email-img{
+  position: relative;
+  top: 32px;
+  left: 100px;
+}
