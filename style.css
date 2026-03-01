@@ -235,11 +235,22 @@
   width: 100%;
 }
 
-.popular-name-wrapper {
+.popular-name-wrapper{
   padding: 20px 0;
   width: 100%;
   display: flex;
   justify-content: space-between;
+}
+.class{
+  
+}
+.class:hover{
+  padding: 20px 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translate(-30px);
+  transition: all 0.3s linear;
 }
 
 .like-btn {

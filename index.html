@@ -4,11 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>loyha</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <div class="img-nav">
-      <div class="container">
+      <div class="container" data-aos="flip-left">
         <br />
         <center>
           <p class="div-nav">
@@ -67,22 +69,22 @@
         <center>
           <h1 class="h1">OUR <span class="h1-span">CATEGORY</span></h1>
         </center>
-        <div class="img-con">
+        <div class="img-con" data-aos="fade-right">
           <div class="dev">
             <h2 class="img-h2">Convertible</h2>
             <img src="./images/Convertible.png" alt="" class="port port1" />
           </div>
-          <div class="div-img comon">
+          <div class="div-img comon" data-aos="fade-right">
             <h2 class="img-h2">Sports</h2>
             <img src="./images/sport 2.png" alt="" class="port con" />
           </div>
         </div>
-        <div class="conta">
+        <div class="conta" data-aos="fade-right">
           <div class="yert">
             <h2 class="img-h2">Hatchback</h2>
             <img src="./images/hashbacak 1.png" alt="" class="port org" />
           </div>
-          <div class="comont">
+          <div class="comont" data-aos="fade-right">
             <h2 class="img-h2">Suv</h2>
             <img
               src="./images/864c88f03500b735ed3060d00dff9975f3ebe742.png"
@@ -99,7 +101,7 @@
       <div class="container">
         <br />
         <h1 class="cars-h1"><span class="popular">Popular</span> Car</h1>
-        <div class="popular-wrapper">
+        <div class="popular-wrapper" data-aos="fade-right">
           <div class="popular-card">
             <div class="popular-card-img">
               <img
@@ -125,7 +127,7 @@
                 alt=""
               />
             </div>
-            <div class="popular-name-wrapper">
+            <div class="popular-name-wrapper" >
               <h1 class="popular-card-name">Nissan GT - R</h1>
               <img class="like-btn" src="./images/like.png" alt="" />
             </div>
@@ -181,7 +183,7 @@
           </h1>
           <br />
         </div>
-        <div class="popular-wrapper">
+        <div class="popular-wrapper" data-aos="fade-right">
           <div class="popular-card">
             <div class="popular-card-img">
               <img
@@ -243,15 +245,14 @@
             <img
               src="./images/92f74dec074acdd579ecaf8742bac9eede524b1f (2).png"
               alt=""
-              style="width: 100%; background-color: #fff"
+              style="width: 100%;background-color: #fff;"
             />
-
-            <div class="popular-name-wrapper">
-              <h1 class="popular-card-name">CR - V</h1>
+             <div class="popular-name-wrapper">
+              <h1 class="popular-card-name">CR -                     V</h1>
               <img class="like-btn" src="./images/like.png" alt="" />
             </div>
             <div class="popular-type">Sport</div>
-            <img src="./images/Spesification.png" alt="" style="" />
+            <img src="./images/Spesification.png" alt="" style=""/>
             <div class="popular-card-buy-sec">
               <h1 class="popular-price">$90K</h1>
               <button class="btn">Buy Now</button>
@@ -262,7 +263,7 @@
       <br />
       <br />
       <br />
-      <div class="popular-wrapper">
+      <div class="popular-wrapper" data-aos="fade-down">
         <div class="popular-card">
           <div class="popular-card-img">
             <img
@@ -351,16 +352,27 @@
           </h1>
         </center>
         <br />
-        <div class="furudo">
+     <center>
+        <div class="furudo" data-aos="flip-left">
           <img src="./images/Card (2).png" alt="" />
           <img src="./images/Card (1).png" alt="" />
           <img src="./images/Card (3).png" alt="" />
         </div>
+     </center>
         <br />
-        <div>
+        <div data-aos="flip-left">
           <img src="./images/Email (1).png" alt="" class="email-img" />
+          <div>
+         <center>
+            <img src="./images/Footer.png" alt="">
+         </center>
+          </div>
         </div>
       </div>
     </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+  AOS.init();
+</script>
   </body>
 </html>
